@@ -44,18 +44,18 @@ ISBN-13: 9780521808903 | ISBN-10: 0521808901</p>
 ## Documentation
 
   - [Introduction](#Introduction)
-  - [Installation instructions](/pages/MBSP#installation)
-  - [The parser](/pages/MBSP#parser)
-  - [The tokenizer](/pages/MBSP#tokenizer)
-  - [The lemmatizer](/pages/MBSP#lemmatizer)
+  - [Installation instructions](#installation)
+  - [The parser](#parser)
+  - [The tokenizer](#tokenizer)
+  - [The lemmatizer](#lemmatizer)
   - [The PP-attacher](#pp-attacher)
-  - [Parse trees](/pages/MBSP#tree)
-  - [Clients and servers](/pages/MBSP#server)
-  - [Configuration](/pages/MBSP#configuration)
-  - [Command-line interface](/pages/MBSP#command_line)
-  - [Extending MBSP](/pages/MBSP#customization)
-  - [Exporting to XML, NLTK, GraphViz](/pages/MBSP#export)
-  - [Licensing](/pages/MBSP#license)
+  - [Parse trees](#tree)
+  - [Clients and servers](#server)
+  - [Configuration](#configuration)
+  - [Command-line interface](#command_line)
+  - [Extending MBSP](#customization)
+  - [Exporting to XML, NLTK, GraphViz](#export)
+  - [Licensing](#license)
 
  
 
