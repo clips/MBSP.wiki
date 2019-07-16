@@ -6,7 +6,7 @@ memory based learning applications developed at CLiPS and
 It provides tools for Tokenization and Sentence Splitting, Part of Speech Tagging, Chunking, Lemmatization, Relation Finding and Prepositional Phrase Attachment.
 The general English version of MBSP has been trained on data from the Wall Street Journal corpus.
 
-![MBSP\_schema](/media/MBSP_schema.gif)
+![MBSP\_schema](/images/MBSP_schema.gif)
 
 ## Download
 
@@ -396,8 +396,8 @@ install</span>
 
 We have precompiled versions of TimblServer which may also work on your
 system (in that case you don't need to install from source): download
-for [Mac OS X 10.5](/media/MBSP-TimblServer1.0.0-OSX10.5.zip) | [Ubuntu
-10.04 (64-bit)](/media/MBSP-TimblServer2.0.0-Ubuntu10.04.zip).
+for [Mac OS X 10.5](www.clips.uantwerpen.be/media/MBSP-TimblServer1.0.0-OSX10.5.zip) | [Ubuntu
+10.04 (64-bit)](www.clips.uantwerpen.be/media/MBSP-TimblServer2.0.0-Ubuntu10.04.zip).
 
 
 
@@ -2108,7 +2108,7 @@ application for drawing graphs and exporting them as images (PDF, PNG,
 When `pizza.dot` is then openend in
 GraphViz it displays the following syntax tree:
 
-![](/media/MBSP_graphviz.jpg)
+![](/images/MBSP_graphviz.jpg)
 
 -----
 
