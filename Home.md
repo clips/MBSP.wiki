@@ -6,7 +6,7 @@ memory based learning applications developed at CLiPS and
 It provides tools for Tokenization and Sentence Splitting, Part of Speech Tagging, Chunking, Lemmatization, Relation Finding and Prepositional Phrase Attachment.
 The general English version of MBSP has been trained on data from the Wall Street Journal corpus.
 
-![MBSP\_schema](/images/MBSP_schema.gif)
+![MBSP\_schema](https://www.clips.uantwerpen.be/media/MBSP_schema.gif)
 
 ## Download
 
@@ -2108,7 +2108,7 @@ application for drawing graphs and exporting them as images (PDF, PNG,
 When `pizza.dot` is then openend in
 GraphViz it displays the following syntax tree:
 
-![](/images/MBSP_graphviz.jpg)
+![tree](https://www.clips.uantwerpen.be/media/MBSP_graphviz.jpg)
 
 -----
 
