@@ -18,13 +18,12 @@ The general English version of MBSP has been trained on data from the Wall Stree
 </colgroup>
 <tbody>
 <tr class="odd">
-<td><a href="/media/MBSP_1.4.zip"><img src="/sites/all/themes/clips/g/download.gif" alt="download" /></a></td>
-<td><strong>MBSP for Python (1.4)</strong> | <a href="/media/MBSP_1.4.zip">download</a> (.zip, 24MB)<br />
+<td><strong>MBSP for Python (1.4)</strong> | <a href="https://www.clips.uantwerpen.be/media/MBSP_1.4.zip">download</a> (.zip, 24MB)<br />
 
 <ul>
 <li>Requires: Python 2.5+ on Unix | Mac | Cygwin.</li>
 <li>Licensed under <a href="http://www.gnu.org/licenses/gpl.html">GPL</a></li>
-<li>Releases: <a href="/media/MBSP_1.4.zip">1.4</a> | <a href="/media/MBSP_1.3.zip">1.3</a> | <a href="/media/MBSP_1.2.zip">1.2</a> | <a href="/media/MBSP_1.1.zip">1.1</a></li>
+<li>Releases: <a href="https://www.clips.uantwerpen.be/media/MBSP_1.4.zip">1.4</a> | <a href="https://www.clips.uantwerpen.be/media/MBSP_1.3.zip">1.3</a> | <a href="https://www.clips.uantwerpen.be/media/MBSP_1.2.zip">1.2</a> | <a href="https://www.clips.uantwerpen.be/media/MBSP_1.1.zip">1.1</a></li>
 <li>Authors:<br />
 Vincent Van Asch (<em>vincent.vanasch at uantwerpen.be</em>),<br />
 Tom De Smedt (<em>tom at organisms.be</em>)</li>
