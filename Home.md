@@ -43,7 +43,7 @@ ISBN-13: 9780521808903 | ISBN-10: 0521808901</p>
 
 ## Documentation
 
-  - [Introduction](https://github.com/clips/MBSP/wiki#Introduction)
+  - [Introduction](#Introduction)
   - [Installation instructions](/pages/MBSP#installation)
   - [The parser](/pages/MBSP#parser)
   - [The tokenizer](/pages/MBSP#tokenizer)
