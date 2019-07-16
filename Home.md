@@ -19,12 +19,12 @@ The general English version of MBSP has been trained on data from the Wall Stree
 <tbody>
 <tr class="odd">
 <td><a href="/media/MBSP_1.4.zip"><img src="/sites/all/themes/clips/g/download.gif" alt="download" /></a></td>
-<td><strong>MBSP for Python (1.4)</strong> | <a href="/media/MBSP_1.4.zip">download</a> (.zip, 24MB)<br />
+<td><strong>MBSP for Python (1.4)</strong> | <a href="/media/MBSP_1.4.zip">download</a> (.zip, 24MB)<br />
 
 <ul>
 <li>Requires: Python 2.5+ on Unix | Mac | Cygwin.</li>
 <li>Licensed under <a href="http://www.gnu.org/licenses/gpl.html">GPL</a></li>
-<li>Releases: <a href="/media/MBSP_1.4.zip">1.4</a> | <a href="/media/MBSP_1.3.zip">1.3</a> | <a href="/media/MBSP_1.2.zip">1.2</a> | <a href="/media/MBSP_1.1.zip">1.1</a></li>
+<li>Releases: <a href="/media/MBSP_1.4.zip">1.4</a> | <a href="/media/MBSP_1.3.zip">1.3</a> | <a href="/media/MBSP_1.2.zip">1.2</a> | <a href="/media/MBSP_1.1.zip">1.1</a></li>
 <li>Authors:<br />
 Vincent Van Asch (<em>vincent.vanasch at uantwerpen.be</em>),<br />
 Tom De Smedt (<em>tom at organisms.be</em>)</li>
@@ -33,7 +33,7 @@ Tom De Smedt (<em>tom at organisms.be</em>)</li>
 <em>Memory-based language processing</em>. Cambridge University Press, Cambridge, UK.<br />
 ISBN-13: 9780521808903 | ISBN-10: 0521808901</p>
 <p><span class="grey" style="text-decoration: underline;">SHA256</span><span class="grey"> checksum of the .zip:</span><br />
-<span class="grey">62be10ece640404058b607d9f15493a2a98d55b7e3a3d9becc6ed5854fa800bc</span> </p></td>
+<span class="grey">62be10ece640404058b607d9f15493a2a98d55b7e3a3d9becc6ed5854fa800bc</span> </p></td>
 <td><a href="http://twitter.com/share" class="twitter-share-button">Tweet</a></td>
 </tr>
 </tbody>
@@ -57,7 +57,7 @@ ISBN-13: 9780521808903 | ISBN-10: 0521808901</p>
   - [Exporting to XML, NLTK, GraphViz](#export)
   - [Licensing](#license)
 
- 
+
 
 -----
 
@@ -91,7 +91,7 @@ Each word has been *tagged* with grammatical information. For example, MBSP dete
 For a human this might seem pretty straightforward, but consider that without any analysis, for a machine the sentence is just a sequence of characters with no meaning.
 
 The tag codes may seem cryptic at first, but consider that it is more concise to say <span class="postag">NNS</span> than <span class="postag">PLURAL NOUN</span> over and over.
-The tag codes are common in natural language processing, it's a good idea to [get acquainted with them](/pages/MBSP-tags). 
+The tag codes are common in natural language processing, it's a good idea to [get acquainted with them](/pages/MBSP-tags).
 
 Something went wrong? Probably the servers didn't have enough time to start:
 
@@ -142,11 +142,10 @@ tagging, 93.8% for <span class="postag">NP</span> chunking, 94.7% for
 <span class="postag">SBJ</span> detection, 79.0% for
 <span class="postag">OBJ</span> detection, and 82.7% for
 <span class="postag">PP</span>-attachment. MBSP is based on the IB1-IG
-and IGT<span class="smallcaps">REE</span> algorithms bundled in our MBL
-software package, called TiMBL.
+and IGTREE algorithms bundled in our MBL software package, called TiMBL.
 
 <span style="text-decoration: underline;">Reference</span>: Daelemans,
-W., Buchholz, S., & Veenstra, J. (1999).    
+W., Buchholz, S., & Veenstra, J. (1999).    
 *Memory-Based Shallow Parsing*. In: Proceedings of CoNLL, Bergen,
 Norway.
 
@@ -219,16 +218,16 @@ University.
 
 Contributing authors: Walter Daelemans, Jakub Zavrel, Sabine Buchholz,
 Jorn Veenstra, Antal van den Bosch, Ko van der Sloot, Bertjan Busser,
-Erik F. Tjong Kim Sang, Jo Meyhi, Vincent Van Asch, Tom De Smedt. 
+Erik F. Tjong Kim Sang, Jo Meyhi, Vincent Van Asch, Tom De Smedt.
 
 For reference you can use:  
 <span class="small">De Smedt T., Van Asch V. & Daelemans, W. (2010).
 *Memory-based Shallow Parser for Python*.  
 CLiPS Technical Report Series (CTRS), vol. 2.
-ISSN <span style="border-collapse: collapse;">2033-3544.
+ISSN <span style="border-collapse: collapse;">2033-3544.
 \[[PDF](http://www.clips.ua.ac.be/sites/default/files/ctrs-002.pdf)\]</span></span>
 
- 
+
 
 -----
 
@@ -263,7 +262,7 @@ module is available in any Python script.
 
 ### Compiling from source
 
- You'll need a [gcc](http://gcc.gnu.org/) compiler. On Windows you'll
+ You'll need a [gcc](http://gcc.gnu.org/) compiler. On Windows you'll
 need [cygwin](http://www.cygwin.com/).  
 In the cygwin installer (`setup.exe`), be
 sure to select the "`devel`" packages for
@@ -274,7 +273,7 @@ installation.
   - Go to the `MBSP/mblem` folder.
   - Delete all files with a "`.o`"
     extension + the current executable binary
-    `mblem_english_bmt`.  
+    `mblem_english_bmt`.  
   - From the command line, do `make` in
     the `MBSP/mblem` folder:
 
@@ -302,22 +301,22 @@ installation.
 > make install
 ```
 
-  - `\[FOLDER\]` is an absolute path to
+  - `[FOLDER]` is an absolute path to
     the folder where Timbl will be built.
   - The Timbl executable will be in
-    `<span class="smallcaps">\[FOLDER\]</span>/bin`
+    `[FOLDER]/bin`
     → copy it to `MBSP/timbl`.
-  - Now build MBT in the same <span class="smallcaps">\[FOLDER\]</span>
+  - Now build MBT in the same `[FOLDER]`
     location:
 
-<span class="smallcaps">Building MBT</span>
+#### Building MBT
 
   - Go to the `MBSP/mbt `folder.
   - Uncompress the source code from the
     `mbt-3.1.3.tar` archive.
   - From the command line, do `configure`
     and `make` in the
-    `MBSP/mbt/mbt-3.1.3` folder: 
+    `MBSP/mbt/mbt-3.1.3` folder:
 
 <!-- end list -->
 
@@ -327,11 +326,8 @@ installation.
 > make install
 ```
 
-  - The Mbt executable will be in
-    `<span class="smallcaps">\[FOLDER\]</span>/bin`
-    → copy it to `MBSP/mbt`.
-  - Delete the build <span class="smallcaps">\[FOLDER\]</span>, it is no
-    longer needed.
+  - The Mbt executable will be in `[FOLDER]` → copy it to `MBSP/mbt`.
+  - Delete the build `[FOLDER]`, it is no longer needed.
 
 ### Module folder location
 
@@ -382,8 +378,8 @@ servers = ['chunk', 'lemma']
 MBSP can be configured to work with multithreading, which can increase
 performance by 25% - 200%.
 `MBSP.config.threading` needs to be set
-to `True`. You also need to build the
-newer TiMBL 6.3+, MBT 3.2+ and TimblServer 2+ from
+to `True`. You also need to build the
+newer TiMBL 6.3+, MBT 3.2+ and TimblServer 2+ from
 [source](http://ilk.uvt.nl/). The installation instructions are mostly
 the same:
 
@@ -395,16 +391,16 @@ the same:
 Older systems may complain that
 `pkg-config` is outdated. In this case,
 before building Timbl, compile pkg-config 0.25+
-(<http://pkgconfig.freedesktop.org>) from source with:
+(<http://pkgconfig.freedesktop.org>) from source with:
 <span class="inline_code">sudo ./configure; sudo make; sudo make
 install</span>
 
 We have precompiled versions of TimblServer which may also work on your
 system (in that case you don't need to install from source): download
-for [Mac OS X 10.5](/media/MBSP-TimblServer1.0.0-OSX10.5.zip) | [Ubuntu
+for [Mac OS X 10.5](/media/MBSP-TimblServer1.0.0-OSX10.5.zip) | [Ubuntu
 10.04 (64-bit)](/media/MBSP-TimblServer2.0.0-Ubuntu10.04.zip).
 
- 
+
 
 -----
 
@@ -529,13 +525,13 @@ Below is a set of concise commands that internally call
     annotated with part-of-speech tags.
   - The `chunk()` command returns a
     string annotated with part-of-speech, chunk and
-    <span class="postag">PNP</span> tags. 
+    <span class="postag">PNP</span> tags.
   - The `lemma()` command takes a single
     word and returns its lemma.
   - The `nouns()`,
     `verbs()` or
     `adjectives()`
-    ` ` command returns a list of nouns,
+    ` ` command returns a list of nouns,
     verbs or adjectives retrieved from the given string.
 
 <!-- end list -->
@@ -564,7 +560,7 @@ MBSP.adjectives(string, lemmatize=False)
 
 Like `parse()`, all of these commands
 have an optional `encoding` parameter
-that is "utf-8" by default. 
+that is "utf-8" by default.
 
 ### Parser output
 
@@ -598,7 +594,7 @@ If you want to analyze the output (i.e. examine the relations between
 words and groups of words), it is more convenient to construct a [parse
 tree](/pages/MBSP#tree) from the output.
 
- 
+
 
 -----
 
@@ -746,7 +742,7 @@ stemmed to *hav*, while it is lemmatized to *have*.
 ### Lemmatization process
 
 Words can have more than one lemma. The lemmatizer's task is to find the
-most suitable: 
+most suitable:
 
   - **Find lemmata**: determines for each word in a sentence which
     lemmata it could be mapped to. The word *saw* is lemmatized to the
@@ -783,7 +779,7 @@ information for interpreting events (e.g. *I sleep* vs. *I sleep
 left unattached. MBSP comes with a memory-based PP-attacher (MBPA)
 trained on sections 2 through 21 of the Penn Treebank II Wall Street
 Journal corpus (WSJ). It will link <span class="postag">PNP</span>
-chunks to other “anchor” chunks. 
+chunks to other “anchor” chunks.
 
 With the PP-attacher enabled, performance is slower but you gain a lot
 of useful information.
@@ -818,7 +814,7 @@ is correct? And which one is correct here: *I
     <span class="postag">NP</span> (e.g. *in “modest amounts”*) and
     <span class="postag">PP</span> + <span class="postag">VBG</span> +
     <span class="postag">NP</span> (*in making paper*) are also
-    considered <span class="postag">PNP</span>’s.   
+    considered <span class="postag">PNP</span>’s.   
 
   - **Classify**: the core of the PP-attacher is a memory-based
     classifier. Candidate anchors are the
@@ -996,9 +992,9 @@ sentence.nltk_tree()
     in-order list of `Word` and
     `Chunk` objects.  
     With `pnp=True`, also groups
-    into `PNPChunk` objects whenever
+    into `PNPChunk` objects whenever
     possible.
-  - <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">Sentence.get()</span> returns
+  - <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">Sentence.get()</span> returns
     the requested tag of the word at the given index.  
     The tag can be `WORD`,
     `LEMMA`,
@@ -1022,7 +1018,7 @@ sentence.nltk_tree()
     `start` and containing all the words
     up to (before) index `stop`.
 
-<span class="smallcaps">Creating a sentence</span>
+#### Creating a sentence
 
 Normally, a sentence is constructed from the output of the
 `parse()` command. Since this output is a
@@ -1189,7 +1185,7 @@ chunk.nearest(type="VP")   # Chunk('sat/VP-1')
   - `Chunk.conjunctions is a list of chunks linked by "and" or "or" to this chunk.  
     For example: in '*going up and down*', the up chunk has conjunctions: \[(Chunk('down'), AND)\].
   - `Chunk.pnp is an alias for the
-    parent `Chunk.prepositional_noun_phrase`.
+    parent `Chunk.prepositional_noun_phrase`.
   - `Chunk.attachments contains related
     prepositional noun phrases
   - `Chunk.anchor references the chunk
@@ -1224,7 +1220,7 @@ have their `Word.pnp and
 All the prepositional noun phrases in a sentence can be retrieved with
 `Sentence.pnp.
 
- 
+
 
 -----
 
@@ -1239,8 +1235,8 @@ MBSP starts four servers:
 |                                                    |                |                                         |                                                                       |
 | -------------------------------------------------- | -------------- | --------------------------------------- | --------------------------------------------------------------------- |
 | <span class="smallcaps">Name </span>               | Address        | <span class="smallcaps">Process </span> | <span class="smallcaps">Description </span>                           |
-| `MBSP.CHUNK        | localhost:6061 | MBT                                     | Server  for finding part-of-speech and chunk tags.                    |
-| `MBSP.LEMMA        | localhost:6062 | TiMBL                                   | Server used by [MBLEM](http://ilk.uvt.nl/mbma/) to find word lemmata. |
+| `MBSP.CHUNK        | localhost:6061 | MBT                                     | Server  for finding part-of-speech and chunk tags.                    |
+| `MBSP.LEMMA        | localhost:6062 | TiMBL                                   | Server used by [MBLEM](http://ilk.uvt.nl/mbma/) to find word lemmata. |
 | `MBSP.RELATION     | localhost:6063 | TiMBL                                   | Server for finding verb-argument chunk relations.                     |
 | `MBSP.PREPOSITION </span> | localhost:6064 | TiMBL                                   | Server for finding <span class="postag">PNP anchors.           |
 
@@ -1254,17 +1250,17 @@ Language Processing.
 
 ### Client
 
-The `Client base class can be used to contact a TiMBL or MBT server running at a given host address, at a given TCP communication port. 
+The `Client base class can be used to contact a TiMBL or MBT server running at a given host address, at a given TCP communication port.
 `Client</span> is then subclassed with `Timbl and <span class="inline_code">Mbt classes.
 
 ```python
 client = MBSP.Client(
-        host = LOCALHOST,
-        port = 6060,
-        name = None,
-         log = False,
-     request = lambda v:v.strip()+'\n',
-    response = lambda v:v)
+        host = LOCALHOST,
+        port = 6060,
+        name = None,
+         log = False,
+     request = lambda v:v.strip()+'\n',
+    response = lambda v:v)
 ```
 
 ```python
@@ -1301,7 +1297,7 @@ client.disconnect()
     `Client.disconnect() when the client
     is no longer needed.
 
-<span class="smallcaps">Request and response formatters</span>
+#### Request and response formatters
 
 Note the `request` and `response` parameters in the
 `Client` constructor. These are formatter
@@ -1353,7 +1349,7 @@ TiMBL's output depends on the way the server *verbosity*
 typically it yields a category string:
 "`CATEGORY {NP-SBJ} `". Depending on the
 verbosity it can also yield different output. For example, verbosity
-option  `+v di+db `yields a **
+option  `+v di+db `yields a **
 category-distance-distribution string:  
 "<span class="inline_code">CATEGORY {VP} DISTRIBUTION { VP 3.11506, n-VP
 2.58232 } DISTANCE {2.02066} </span>".
@@ -1436,8 +1432,8 @@ For example:
 >>> print MBSP.client.log[MBSP.RELATION]
 
 {'-1 0 0 eat VBP - - - - - - - I PRP NP VBP VP ?': 'CATEGORY {NP-SBJ}\n',
-  '1 0 0 eat VBP - - - eat VBP VP - pizza NN NP NN PNP ?': 'CATEGORY {NP-OBJ}\n',
-  '2 0 0 eat VBP eat VBP VP pizza NN NP - fork NN PNP - - ?': 'CATEGORY {-}\n'}
+  '1 0 0 eat VBP - - - eat VBP VP - pizza NN NP NN PNP ?': 'CATEGORY {NP-OBJ}\n',
+  '2 0 0 eat VBP eat VBP VP pizza NN NP - fork NN PNP - - ?': 'CATEGORY {-}\n'}
 ```
 
 Three requests were sent to the relation server to find the sentence
@@ -1465,13 +1461,13 @@ server = MBSP.Server(
 ```
 
 ```python
-server.name                # LEMMA
-server.host                # LOCALHOST
-server.port                # 6062
-server.process             # TIMBL
-server.features            # {'-f': '/models/em.data', '-m': 'M', '-w': 2, '-k-: 5}
-server.ping                # ('c = = = = = = = = = = = = = = = = = = = B ?\n',
-                           #  'CATEGORY {ABB-X}\n')
+server.name                # LEMMA
+server.host                # LOCALHOST
+server.port                # 6062
+server.process             # TIMBL
+server.features            # {'-f': '/models/em.data', '-m': 'M', '-w': 2, '-k-: 5}
+server.ping                # ('c = = = = = = = = = = = = = = = = = = = B ?\n',
+                           #  'CATEGORY {ABB-X}\n')
 ```
 
 ```python
@@ -1490,7 +1486,7 @@ server.stop()
 
   - `Server.features` specifies the
     training data file and various options (see the [TiMBL
-    manual](http://ilk.uvt.nl/downloads/pub/papers/Timbl_6.2_Manual.pdf)).` `
+    manual](http://ilk.uvt.nl/downloads/pub/papers/Timbl_6.2_Manual.pdf)).` `
   - `Server.start()` raises a
     `ServerTimeoutError` when the server
     doesn't start in the given time.  
@@ -1507,12 +1503,12 @@ server.stop()
     Sending a sample request and validating the response is the only
     safe way to figure out you are addressing the right server.
 
-<span class="smallcaps">Stopping a server</span>
+#### Stopping a server
 
 When a server is stopped, the background process is killed. The
 `Server.pid` process id is stored as a
 temporary file so that MBSP can retrieve which servers are up and
-running across Python sessions – you don't need to stop and restart a
+running across Python sessions – you don't need to stop and restart a
 server each time you run a new Python script.
 
 If the process id is lost (for example, the system did a cleanup of
@@ -1532,7 +1528,7 @@ Manager or Mac OS X's Activity Monitor.
 MBSP can also be [configured](/pages/MBSP#configuration) to
 automatically stop its servers when Python exits.
 
- 
+
 
 -----
 
@@ -1589,11 +1585,11 @@ client requests and the servers' responses are logged in the
 <tr class="even">
 <td>hosts</td>
 <td>`[LOCALHOST, LOCALHOST, LOCALHOST, LOCALHOST]`</td>
-<td>Server IP addresses. </td>
+<td>Server IP addresses. </td>
 </tr>
 <tr class="odd">
 <td>`ports`</td>
-<td>`[6061, 6062, 6063, 6064]  `</td>
+<td>`[6061, 6062, 6063, 6064]  `</td>
 <td>Server ports.</td>
 </tr>
 <tr class="even">
@@ -1604,7 +1600,7 @@ client requests and the servers' responses are logged in the
 <tr class="odd">
 <td>`autostop `</td>
 <td>`False `</td>
-<td>Automatically stop servers? </td>
+<td>Automatically stop servers? </td>
 </tr>
 <tr class="even">
 <td>`log `</td>
@@ -1613,14 +1609,14 @@ client requests and the servers' responses are logged in the
 </tr>
 <tr class="odd">
 <td>`verbose`</td>
-<td>`True  `</td>
-<td>Server startup message? </td>
+<td>`True  `</td>
+<td>Server startup message? </td>
 </tr>
 <tr class="even">
 <td>`paths `</td>
 <td><span class="inline_code">{'timbl': MODULE+'/timbl/Timbl'),<br />
-   'mbt': MODULE+'/mbt/Mbt'),<br />
- 'mblem': MODULE+'/mblem/mblem_english_bmt'),<br />
+   'mbt': MODULE+'/mbt/Mbt'),<br />
+ 'mblem': MODULE+'/mblem/mblem_english_bmt'),<br />
 'models': MODULE+'/models')} </span></td>
 <td>Binaries and training data.</td>
 </tr>
@@ -1637,7 +1633,7 @@ client requests and the servers' responses are logged in the
 </tbody>
 </table>
 
- 
+
 
 -----
 
@@ -1680,7 +1676,7 @@ Short options can be concatenated, e.g.:
 <span class="inline_code">python mbsp.py parse -OTL -f
 camelot.txt</span>
 
- 
+
 
 -----
 
@@ -1812,7 +1808,7 @@ sentence are automatically modified as well. In the same way,
 `TokenList.tags.append()` has an
 additional `values` parameter where you
 can enter the values of the new tag for each token in each sentence
-(<span class="postag"> </span>by default,
+(<span class="postag"> </span>by default,
 <span class="postag">O</span>).
 
 For example:
@@ -1864,7 +1860,7 @@ object: a Python list with some additional functionality:
     group.
   - `Servers` will check that all servers
     in the group use a different port and a different name.
-  - ` `When a server is added, its
+  - ` `When a server is added, its
     `Server.group` attribute will refer
     to the `Servers` object.
   - When a server is added, the `on_register` event will be fired.
@@ -1932,8 +1928,7 @@ biomedical MBT server. We append the original chunk tags to the updated
 output and pass it back to MBSP. MBSP will continue to look for
 relations and prepositions with the updated tags.
 
-<span class="smallcaps">Replacing a default server before it
-starts</span>
+#### Replacing a default server before it starts
 
 Assume you want to *replace* a default server with one of your own. If
 MBSP's servers are [configured](/pages/MBSP#configuration) to start
@@ -1943,7 +1938,7 @@ replace them. The way to do this is to disable MBSP's
 servers to `active_servers`, and then
 implement your own autostart in your own script.
 
- 
+
 
 -----
 
@@ -1966,49 +1961,49 @@ MBSP.Text.from_xml(xml) # Returns a new Text from the given XML string.
 ```
 
 The XML output is
-a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<text\></span> element
+a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<text\></span> element
 consisting of one or
-more <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<sentence\></span> elements.
+more <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<sentence\></span> elements.
 Each \<sentence\> has a
-unique <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">id</span>attribute,
-a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">token</span> descriptor
+unique <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">id</span>attribute,
+a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">token</span> descriptor
 and consists
-of <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk\></span> and <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chink\></span> elements.
-A <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk\></span> can
+of <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk\></span> and <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chink\></span> elements.
+A <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk\></span> can
 have
-a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">type</span> attribute
-(e.g.<span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">NP</span>, <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">VP</span>)
+a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">type</span> attribute
+(e.g.<span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">NP</span>, <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">VP</span>)
 and/or
-a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">relation</span> attribute
-(e.g. <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">SBJ</span>).
+a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">relation</span> attribute
+(e.g. <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">SBJ</span>).
 In this case it can also have
-an <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">of</span> attribute
+an <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">of</span> attribute
 with
-the <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">id</span> of
+the <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">id</span> of
 the
-related <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">VP</span>chunk.
- A <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk
-type=”PNP”\></span> element can also have
-an <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">of</span> attribute,
+related <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">VP</span>chunk.
+ A <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk
+type=”PNP”\></span> element can also have
+an <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">of</span> attribute,
 with
-the <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">anchor</span> of
+the <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">anchor</span> of
 the chunk to which it is attached.
-A <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk\></span> consists
-of <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<word\></span> elements,
+A <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk\></span> consists
+of <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<word\></span> elements,
 or
-other <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk\></span> elements
+other <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<chunk\></span> elements
 in the case of
-a <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">PNP</span>.
-A <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<word\></span> element
+a <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">PNP</span>.
+A <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<word\></span> element
 contains the actual word and can have
-a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">type</span> attribute
-(e.g. <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">NN</span>)
+a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">type</span> attribute
+(e.g. <span class="postag" style="font: normal normal bold 0.85em/normal Arial; padding-top: 0px; padding-right: 1px; padding-bottom: 0px; padding-left: 1px;">NN</span>)
 and
-a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">lemma</span> attribute.
+a <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">lemma</span> attribute.
 If MBSP was extended with custom tags these will be listed in
-the <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<sentence\>
-token</span> attribute and
-as <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<word\></span> attributes.
+the <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<sentence\>
+token</span> attribute and
+as <span class="inline_code" style="font-family: Courier, monospace; font-size: 12px;">\<word\></span> attributes.
 
 For example:
 
@@ -2020,63 +2015,63 @@ print(MBSP.xml(s))
 <span class="inline_code">\<?xml version="1.0" encoding="UTF-8"?\>  
 </span><span style="font-family: Courier, monospace; font-size: 12px;">\<text\>  
 </span><span style="font-family: Courier, monospace; font-size: 12px;">\<sentence
-id="1"   
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-    token="word, part-of-speech, chunk, preposition, relation, anchor,
+id="1"   
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+    token="word, part-of-speech, chunk, preposition, relation, anchor,
 lemma"\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \<chunk type="NP" relation="SBJ" of="1.1"\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-     \<word type="PRP" lemma="i"\>I\</word\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \</chunk\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \<chunk type="VP" id="1.1" anchor="1.A1"\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-     \<word type="VBP" lemma="eat"\>eat\</word\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \</chunk\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \<chunk type="NP" relation="OBJ" of="1.1"\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-     \<word type="NN" lemma="pizza"\>pizza\</word\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \</chunk\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \<chunk type="PNP" of="1.A1"\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-     \<chunk type="PP"\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-         \<word type="IN" lemma="with"\>with\</word\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-     \</chunk\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-     \<chunk type="NP"\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-         \<word type="DT" lemma="a"\>a\</word\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-         \<word type="NN" lemma="fork"\>fork\</word\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-     \</chunk\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \</chunk\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \<chink\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
-     \<word type="." lemma="."\>.\</word\>  
-</span><span style="font-family: Courier, monospace; font-size: 12px;">  
- \</chink\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \<chunk type="NP" relation="SBJ" of="1.1"\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+     \<word type="PRP" lemma="i"\>I\</word\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \</chunk\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \<chunk type="VP" id="1.1" anchor="1.A1"\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+     \<word type="VBP" lemma="eat"\>eat\</word\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \</chunk\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \<chunk type="NP" relation="OBJ" of="1.1"\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+     \<word type="NN" lemma="pizza"\>pizza\</word\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \</chunk\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \<chunk type="PNP" of="1.A1"\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+     \<chunk type="PP"\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+         \<word type="IN" lemma="with"\>with\</word\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+     \</chunk\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+     \<chunk type="NP"\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+         \<word type="DT" lemma="a"\>a\</word\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+         \<word type="NN" lemma="fork"\>fork\</word\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+     \</chunk\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \</chunk\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \<chink\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+     \<word type="." lemma="."\>.\</word\>  
+</span><span style="font-family: Courier, monospace; font-size: 12px;">  
+ \</chink\>  
 </span><span style="font-family: Courier, monospace; font-size: 12px;">\</sentence\>  
 </span><span style="font-family: Courier, monospace; font-size: 12px;">\</text\></span>
 
 ### Exporting to NLTK
 
 The `MBSP.tree` module has
-an `nltk_tree()` command that returns
+an `nltk_tree()` command that returns
 an `nltk.tree.Tree` object from the given
 `MBSP.Sentence` object. This way the
-output from MBSP can be integrated into [NLTK](http://nltk.org) for
-further processing. 
+output from MBSP can be integrated into [NLTK](http://nltk.org) for
+further processing.
 
 ```python
 s = MBSP.parse('I eat pizza with a fork.')
