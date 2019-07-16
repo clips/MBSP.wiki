@@ -1227,17 +1227,15 @@ All the prepositional noun phrases in a sentence can be retrieved with
 
 MBSP uses a client-server architecture so that the data only has to be loaded once.
 From then on it is available as a server that can be contacted with the TCP protocol. MBSP has a `Client and a `Server class that communicate using the Python `socket module.
-`Server is a wrapper around `subprocess.Popen and starts TiMBL or MBT as a background process.
+`Server` is a wrapper around `subprocess.Popen` and starts TiMBL or MBT as a background process.
 
 MBSP starts four servers:
 
-|                                                    |                |                                         |                                                                       |
-| -------------------------------------------------- | -------------- | --------------------------------------- | --------------------------------------------------------------------- |
-| <span class="smallcaps">Name </span>               | Address        | <span class="smallcaps">Process </span> | <span class="smallcaps">Description </span>                           |
-| `MBSP.CHUNK        | localhost:6061 | MBT                                     | Server  for finding part-of-speech and chunk tags.                    |
-| `MBSP.LEMMA        | localhost:6062 | TiMBL                                   | Server used by [MBLEM](http://ilk.uvt.nl/mbma/) to find word lemmata. |
-| `MBSP.RELATION     | localhost:6063 | TiMBL                                   | Server for finding verb-argument chunk relations.                     |
-| `MBSP.PREPOSITION </span> | localhost:6064 | TiMBL                                   | Server for finding <span class="postag">PNP anchors.           |
+| Name              | Address        | Process  | Description |
+| MBSP.CHUNK        | localhost:6061 | MBT                                     | Server  for finding part-of-speech and chunk tags.                    |
+| MBSP.LEMMA        | localhost:6062 | TiMBL                                   | Server used by [MBLEM](http://ilk.uvt.nl/mbma/) to find word lemmata. |
+| MBSP.RELATION     | localhost:6063 | TiMBL                                   | Server for finding verb-argument chunk relations.                     |
+| MBSP.PREPOSITION  | localhost:6064 | TiMBL                                   | Server for finding <span class="postag">PNP anchors.           |
 
 **TiMBL**: memory-based learning is an elegantly simple and robust
 machine-learning method applicable to a wide range of tasks in Natural
@@ -1275,25 +1273,25 @@ client.send(request, timeout=None)
 client.disconnect()
 ```
 
-  - `Client.connect() raises a
-    `ServerConnectionError if the server
+  - `Client.connect()` raises a
+    `ServerConnectionError` if the server
     can't be contacted.
-  - `ServerConnectionError.code can
+  - `ServerConnectionError.code` can
     contain additional information, such as
-    `CONNECTION_RESET_BY_PEER,
-    `CONNECTION_REFUSED or
-    `BROKEN_PIPE.
-  - `Client.send() prepares the request,
+    `CONNECTION_RESET_BY_PEER`,
+    `CONNECTION_REFUSED` or
+    `BROKEN_PIPE`.
+  - `Client.send()` prepares the request,
     sends it to the server and returns the response.  
-    `Client.send() raises a
-    `ClientDisconnectedError if
-    `Client.connect() is not called
+    `Client.send()` raises a
+    `ClientDisconnectedError` if
+    `Client.connect()` is not called
     first.  
     If `timeout` is given and no response
     is returned in the given time, a
     `ClientTimeoutError` is raised.
   - Make sure to clean up with
-    `Client.disconnect() when the client
+    `Client.disconnect()` when the client
     is no longer needed.
 
 #### Request and response formatters
