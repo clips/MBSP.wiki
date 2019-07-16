@@ -1572,13 +1572,13 @@ client requests and the servers' responses are logged in the
 <td><span class="smallcaps">Description </span></td>
 </tr>
 <tr class="even">
-<td>`MODULE`</td>
+<td>MODULE</td>
 <td>`os.path.dirname(os.path.abspath(__file__))`</td>
 <td>MBSP folder path.</td>
 </tr>
 <tr class="odd">
-<td>`LOCALHOST `</td>
-<td>`'localhost' `</td>
+<td>LOCALHOST</td>
+<td>'localhost'</td>
 <td>Localhost IP address.</td>
 </tr>
 <tr class="even">
@@ -1587,32 +1587,32 @@ client requests and the servers' responses are logged in the
 <td>Server IP addresses. </td>
 </tr>
 <tr class="odd">
-<td>`ports`</td>
-<td>`[6061, 6062, 6063, 6064]  `</td>
+<td>ports</td>
+<td>[6061, 6062, 6063, 6064]</td>
 <td>Server ports.</td>
 </tr>
 <tr class="even">
-<td>`autostart `</td>
-<td>`True `</td>
+<td>autostart</td>
+<td>True</td>
 <td>Automatically start servers?</td>
 </tr>
 <tr class="odd">
-<td>`autostop `</td>
-<td>`False `</td>
+<td>autostop</td>
+<td>False</td>
 <td>Automatically stop servers? </td>
 </tr>
 <tr class="even">
-<td>`log `</td>
-<td>`False `</td>
+<td>log</td>
+<td>False</td>
 <td>Log server requests?</td>
 </tr>
 <tr class="odd">
-<td>`verbose`</td>
-<td>`True  `</td>
+<td>verbose</td>
+<td>True</td>
 <td>Server startup message? </td>
 </tr>
 <tr class="even">
-<td>`paths `</td>
+<td>paths</td>
 <td><span class="inline_code">{'timbl': MODULE+'/timbl/Timbl'),<br />
    'mbt': MODULE+'/mbt/Mbt'),<br />
  'mblem': MODULE+'/mblem/mblem_english_bmt'),<br />
@@ -1620,13 +1620,13 @@ client requests and the servers' responses are logged in the
 <td>Binaries and training data.</td>
 </tr>
 <tr class="odd">
-<td>`threading`</td>
-<td>`False`</td>
+<td>threading</td>
+<td>False</td>
 <td>See <a href="/pages/MBSP#installation">installation instructions</a>.</td>
 </tr>
 <tr class="even">
-<td>`encoding `</td>
-<td>`'utf-8' `</td>
+<td>encoding</td>
+<td>'utf-8'</td>
 <td>Default character encoding.</td>
 </tr>
 </tbody>
